@@ -10,8 +10,8 @@
   "type": "module",
   "main": "mcp-server.js",
   "scripts": {
+      "start": "node mcp-server.js",
     "dev":"nodemon mcp-server.js",
-    "run":"node mcp-server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
