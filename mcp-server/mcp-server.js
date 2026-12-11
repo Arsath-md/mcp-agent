@@ -11,12 +11,12 @@ const nodehandle = toNodeHandler(handler)
 const hostvalidation = localhostHostValidation();
 const originvalidation = localhostOriginValidation();
 
-const PORT =process.env.PORT;
+const PORT =process.env.PORT||3000;
  
 createServer((req,res)=>{
 
-if(!hostvalidation(req , res)) return;
-if(!originvalidation(req,res)) return; 
+// if(!hostvalidation(req , res)) return;
+// if(!originvalidation(req,res)) return; 
 nodehandle(req,res);
 
 }).listen(PORT,"0.0.0.0",()=>{
